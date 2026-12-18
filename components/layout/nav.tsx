@@ -18,11 +18,12 @@ interface NavProps {
   id?: string;
   locale: string;
   publishedLocales: string[];
+  customLocales?: Array<{ code: string; name: string; region: string; dir?: "ltr" | "rtl" }>;
   brandName: string;
   labels: Record<string, string>;
 }
 
-export function Nav({ className, children, id, locale, publishedLocales, brandName, labels }: NavProps) {
+export function Nav({ className, children, id, locale, publishedLocales, customLocales, brandName, labels }: NavProps) {
   const pathname = usePathname();
   const langRef = useRef<HTMLDetailsElement>(null);
 
@@ -67,9 +68,9 @@ export function Nav({ className, children, id, locale, publishedLocales, brandNa
                 <Globe className="h-4 w-4 text-blue-800" />
                 <span>{locale}</span>
               </summary>
-              <div className="absolute right-0 top-[calc(100%+0.5rem)] z-50 min-w-36 rounded-md border bg-white p-1 text-slate-900 shadow-lg">
+              <div className="absolute right-0 top-[calc(100%+0.5rem)] z-50 max-h-72 min-w-36 overflow-y-auto rounded-md border bg-white p-1 text-slate-900 shadow-lg">
                 {publishedLocales.map((code) => {
-                  const meta = getLocaleMeta(code);
+                  const meta = getLocaleMeta(code, customLocales);
                   return (
                     <Link
                       key={code}

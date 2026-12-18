@@ -8,8 +8,6 @@
 
 # testing
 /coverage
-/data/
-*.log
 
 # next.js
 /.next/

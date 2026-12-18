@@ -89,6 +89,7 @@ export default async function LocaleLayout({
         <Nav
           locale={locale}
           publishedLocales={settings.publishedLocales}
+          customLocales={settings.customLocales}
           brandName={settings.brandName}
           labels={{
             home: t["nav.home"],
