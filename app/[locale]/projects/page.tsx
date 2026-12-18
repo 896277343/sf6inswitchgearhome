@@ -1,3 +1,4 @@
+import { T } from "@/components/i18n/text";
 // Next.js Imports
 import Image from "next/image";
 import Link from "next/link";
@@ -125,20 +126,19 @@ export default function ProjectsPage() {
           <Breadcrumb className="mb-8 text-white/80">
             <BreadcrumbList>
               <BreadcrumbItem>
-                <BreadcrumbLink href="/" className="text-white/80 hover:text-white">Home</BreadcrumbLink>
+                <BreadcrumbLink href="/" className="text-white/80 hover:text-white"><T id="txt_3a78695388b3" /></BreadcrumbLink>
               </BreadcrumbItem>
               <BreadcrumbSeparator className="text-white/50" />
               <BreadcrumbItem>
-                <BreadcrumbPage className="text-white">Projects</BreadcrumbPage>
+                <BreadcrumbPage className="text-white"><T id="txt_04e2a9728af7" /></BreadcrumbPage>
               </BreadcrumbItem>
             </BreadcrumbList>
           </Breadcrumb>
           
           <div className="text-center max-w-4xl mx-auto">
-            <h1 className="text-4xl sm:text-5xl font-bold mb-6">Our SF6 Gas Projects</h1>
+            <h1 className="text-4xl sm:text-5xl font-bold mb-6"><T id="txt_784248fa04d3" /></h1>
             <p className="text-xl mb-8 opacity-90">
-              Successful SF6 gas solutions for various industries and applications
-            </p>
+              <T id="txt_32fd565dd960" /> </p>
           </div>
         </div>
       </section>
@@ -179,17 +179,14 @@ export default function ProjectsPage() {
       <section className="py-20 bg-blue-800 text-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold mb-6">Ready to Start Your SF6 Gas Project?</h2>
+            <h2 className="text-3xl font-bold mb-6"><T id="txt_26c0e205c1f0" /></h2>
             <p className="text-xl mb-8 opacity-90">
-              Contact us today to discuss your specific requirements and how we can help you achieve your goals.
-            </p>
+              <T id="txt_f81ddd232680" /> </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Button className="bg-white text-blue-800 hover:bg-blue-50 text-lg px-8 py-6">
-                Get a Free Consultation
-              </Button>
+                <T id="txt_9428a6f88ebe" /> </Button>
               <Button className="bg-transparent border border-white hover:bg-white/10 text-lg px-8 py-6">
-                View More Projects
-              </Button>
+                <T id="txt_ef4bbc2e18e0" /> </Button>
             </div>
           </div>
         </div>
@@ -198,10 +195,9 @@ export default function ProjectsPage() {
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4 text-gray-900">Products Used In Our Projects</h2>
+            <h2 className="text-3xl font-bold mb-4 text-gray-900"><T id="txt_5342d9ea85da" /></h2>
             <p className="text-gray-600 max-w-3xl mx-auto">
-              Explore a selection of SF6 equipment commonly used across our project deployments.
-            </p>
+              <T id="txt_54584031e76c" /> </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
             {featuredProducts.map((product) => (
@@ -228,7 +224,7 @@ export default function ProjectsPage() {
                       {product.name}
                     </h3>
                     <div className="flex items-center text-blue-600 mt-2 text-sm">
-                      <span>View Details</span>
+                      <span><T id="txt_90789c12d073" /></span>
                       <ChevronRight size={16} className="ml-1" />
                     </div>
                   </div>
@@ -280,7 +276,7 @@ const ProjectCard = ({
       <h3 className="text-xl font-semibold mb-3 text-blue-800">{title}</h3>
       <p className="text-gray-600 mb-4">{description}</p>
       <Link href={href} className="text-blue-800 font-medium flex items-center gap-2">
-        View details <ChevronRight size={16} />
+        <T id="txt_d1bf045bb524" /> <ChevronRight size={16} />
       </Link>
     </div>
   );

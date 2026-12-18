@@ -1,3 +1,4 @@
+import { T } from "@/components/i18n/text";
 import Link from "next/link";
 import Script from "next/script";
 import type { Metadata } from "next";
@@ -69,21 +70,17 @@ export default function Sf6CalculatorPage() {
           <div className="max-w-3xl">
             <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-sm text-blue-50">
               <Calculator className="h-4 w-4" />
-              SF6 gas handling tools
-            </div>
+              <T id="txt_8b1c14a6099c" /> </div>
             <h1 className="text-3xl font-bold text-balance sm:text-5xl">
-              SF6 Calculator
-            </h1>
+              <T id="txt_747fe9ac59de" /> </h1>
             <p className="mt-5 max-w-2xl text-base leading-7 text-blue-50 sm:text-xl">
-              Estimate SF6 recovery time, vacuum pump-down time, residual gas quantity, density, humidity conversion,
-              leak rate and common gas handling units from one practical tool page.
-            </p>
+              <T id="txt_c5a8938897f8" /> </p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <Button asChild size="lg" className="bg-white text-blue-800 hover:bg-blue-50">
-                <Link href="#calculator">Start calculating</Link>
+                <Link href="#calculator"><T id="txt_42bfaa3abf60" /></Link>
               </Button>
               <Button asChild size="lg" className="border border-white bg-transparent hover:bg-white/10">
-                <Link href="/contact">Discuss your SF6 project</Link>
+                <Link href="/contact"><T id="txt_b2b301275082" /></Link>
               </Button>
             </div>
           </div>
@@ -115,16 +112,13 @@ export default function Sf6CalculatorPage() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="rounded-lg border border-slate-200 p-6 sm:flex sm:items-center sm:justify-between sm:gap-8">
             <div>
-              <h2 className="text-2xl font-semibold text-slate-950">Need equipment-specific values?</h2>
+              <h2 className="text-2xl font-semibold text-slate-950"><T id="txt_0d20e3afc9f8" /></h2>
               <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600">
-                Send us your gas compartment volume, pressure, target vacuum, and operating conditions.
-                We can help match the right SF6 recovery, filling, monitoring, or regeneration equipment.
-              </p>
+                <T id="txt_030d1b684b86" /> </p>
             </div>
             <Button asChild size="lg" className="mt-5 bg-blue-800 text-white hover:bg-blue-700 sm:mt-0">
               <Link href="/contact">
-                Request support
-                <ArrowRight className="ml-2 h-4 w-4" />
+                <T id="txt_0161a5f1198c" /> <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
           </div>

@@ -1,5 +1,6 @@
 ﻿'use client';
 
+import { T } from "@/components/i18n/text";
 import { useState } from "react";
 import { siteConfig } from "@/site.config";
 import { buildProductSchema } from "../product-schema";
@@ -106,11 +107,11 @@ export default function ProductContent() {
           <Breadcrumb>
             <BreadcrumbList>
               <BreadcrumbItem>
-                <BreadcrumbLink href="/">Home</BreadcrumbLink>
+                <BreadcrumbLink href="/"><T id="txt_3a78695388b3" /></BreadcrumbLink>
               </BreadcrumbItem>
               <BreadcrumbSeparator />
               <BreadcrumbItem>
-                <BreadcrumbLink href="/products">Products</BreadcrumbLink>
+                <BreadcrumbLink href="/products"><T id="txt_4edc8bfafc6b" /></BreadcrumbLink>
               </BreadcrumbItem>
               <BreadcrumbSeparator />
               <BreadcrumbItem>
@@ -173,7 +174,7 @@ export default function ProductContent() {
                   {product.name}
                 </h1>
                 <Badge className="mb-4" variant="secondary">
-                  Model Name: {product.model}
+                  <T id="txt_1274addbe2f8" /> {product.model}
                 </Badge>
                 <p className="text-base text-gray-600 leading-7 sm:text-lg sm:leading-relaxed">
                   {product.description}
@@ -182,7 +183,7 @@ export default function ProductContent() {
 
               {/* Key Features */}
               <div className="space-y-3">
-                <h3 className="font-semibold text-gray-900">Key Features</h3>
+                <h3 className="font-semibold text-gray-900"><T id="txt_1d4105a0707d" /></h3>
                 <ul className="space-y-2">
                   {product.features.slice(0, 4).map((feature, index) => (
                     <li key={index} className="flex items-start gap-2 text-gray-600">
@@ -196,19 +197,19 @@ export default function ProductContent() {
               {/* Product Meta */}
               <div className="grid grid-cols-2 gap-3 py-4 border-y sm:gap-4">
                 <div>
-                  <span className="text-sm text-gray-500">Availability</span>
+                  <span className="text-sm text-gray-500"><T id="txt_12f67f8539c4" /></span>
                   <p className="font-semibold text-green-600">{product.availability}</p>
                 </div>
                 <div>
-                  <span className="text-sm text-gray-500">Delivery Time</span>
+                  <span className="text-sm text-gray-500"><T id="txt_71ab98d059af" /></span>
                   <p className="font-semibold">{product.deliveryTime}</p>
                 </div>
                 <div>
-                  <span className="text-sm text-gray-500">Warranty</span>
+                  <span className="text-sm text-gray-500"><T id="txt_4b721747570a" /></span>
                   <p className="font-semibold">{product.warranty}</p>
                 </div>
                 <div>
-                  <span className="text-sm text-gray-500">Min. Order</span>
+                  <span className="text-sm text-gray-500"><T id="txt_a36385ccfd2c" /></span>
                   <p className="font-semibold">{product.minOrder}</p>
                 </div>
               </div>
@@ -232,8 +233,7 @@ export default function ProductContent() {
                 >
                   <a href="#inquiry">
                     <MessageSquare className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
-                    Send Inquiry
-                  </a>
+                    <T id="txt_942821724cf9" /> </a>
                 </Button>
                 <Button 
                   size="lg" 
@@ -243,8 +243,7 @@ export default function ProductContent() {
                 >
                   <a href="#contact">
                     <Phone className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
-                    Contact Us
-                  </a>
+                    <T id="txt_98b67063cf8e" /> </a>
                 </Button>
               </div>
             </div>
@@ -269,21 +268,13 @@ export default function ProductContent() {
                 <CardContent className="p-6">
                   <h2 className="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-2">
                     <FileText className="w-6 h-6" />
-                    Product Description
-                  </h2>
+                    <T id="txt_36a4bdd1c275" /> </h2>
                   <div className="prose max-w-none text-gray-600 space-y-4">
                     <p>
-                      The {product.name} is a state-of-the-art gas detection device designed specifically 
-                      for SF6 (Sulfur Hexafluoride) leak detection in electrical equipment. Utilizing advanced 
-                      infrared technology, this detector provides accurate and reliable measurements with 
-                      ppm-level precision.
-                    </p>
+                      <T id="txt_b344d80e24a3" /> {product.name} <T id="txt_bb807a450ec9" /> </p>
                     <p>
-                      Equipped with a built-in air pump, the device ensures efficient sampling and rapid 
-                      response times. The high-quality sensor offers an exceptional 10-year lifespan, 
-                      reducing maintenance costs and ensuring long-term reliability.
-                    </p>
-                    <h3 className="text-lg font-semibold text-gray-900 mt-6">Key Benefits</h3>
+                      <T id="txt_3696c9b2791e" /> </p>
+                    <h3 className="text-lg font-semibold text-gray-900 mt-6"><T id="txt_9eed7875012f" /></h3>
                     <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
                       {product.features.map((feature, index) => (
                         <li key={index} className="flex items-start gap-2">
@@ -301,8 +292,7 @@ export default function ProductContent() {
                 <CardContent className="p-6">
                   <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-2">
                     <Zap className="w-6 h-6" />
-                    Technical Specifications
-                  </h2>
+                    <T id="txt_5e26d86f5957" /> </h2>
                   <div className="overflow-x-auto rounded-lg border border-gray-100">
                     <table className="min-w-[32rem] w-full text-sm sm:min-w-0 sm:text-base">
                       <tbody className="divide-y divide-gray-200">
@@ -327,8 +317,7 @@ export default function ProductContent() {
                 <CardContent className="p-6">
                   <h2 className="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-2">
                     <Shield className="w-6 h-6" />
-                    Applications
-                  </h2>
+                    <T id="txt_98e33b0f3104" /> </h2>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     {product.applications.map((app, index) => (
                       <div key={index} className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg">
@@ -346,7 +335,7 @@ export default function ProductContent() {
               <Card id="inquiry" className="lg:sticky lg:top-24">
                 <CardContent className="p-4 sm:p-6">
                   <h3 className="text-xl font-bold text-gray-900 mb-4">
-                    Send Inquiry About {product.name}
+                    <T id="txt_22a0a9c9dca3" /> {product.name}
                   </h3>
                   <form 
                     method="POST" 
@@ -365,7 +354,7 @@ export default function ProductContent() {
                     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                       <div>
                         <label className="block text-sm font-medium text-gray-700 mb-1">
-                          Your Name <span className="text-red-500">*</span>
+                          <T id="txt_9cd26bee4d76" /> <span className="text-red-500">*</span>
                         </label>
                         <input
                           type="text"
@@ -377,7 +366,7 @@ export default function ProductContent() {
                       </div>
                       <div>
                         <label className="block text-sm font-medium text-gray-700 mb-1">
-                          Email <span className="text-red-500">*</span>
+                          <T id="txt_969ccbd3cf63" /> <span className="text-red-500">*</span>
                         </label>
                         <input
                           type="email"
@@ -390,7 +379,7 @@ export default function ProductContent() {
                     </div>
                     <div>
                       <label className="block text-sm font-medium text-gray-700 mb-1">
-                        Message <span className="text-red-500">*</span>
+                        <T id="txt_2f77668a9dfb" /> <span className="text-red-500">*</span>
                       </label>
                       <textarea
                         name="content"
@@ -404,13 +393,12 @@ export default function ProductContent() {
                     
                     <Button type="submit" className="h-11 w-full bg-blue-600 text-sm hover:bg-blue-700 sm:h-12 sm:text-base">
                       <MessageSquare className="w-4 h-4 mr-2" />
-                      Send Inquiry
-                    </Button>
+                      <T id="txt_942821724cf9" /> </Button>
                   </form>
 
                   {/* Contact Info */}
                   <div id="contact" className="mt-6 pt-6 border-t space-y-3">
-                    <h4 className="font-semibold text-gray-900">Contact Information</h4>
+                    <h4 className="font-semibold text-gray-900"><T id="txt_7c01aec3b1d2" /></h4>
                     <div className="flex items-center gap-3 text-gray-600">
                       <Phone className="w-5 h-5 text-blue-500" />
                       <span>{siteConfig.contact.phone}</span>
@@ -436,7 +424,7 @@ export default function ProductContent() {
       {/* Related Products */}
       <section className="py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="mb-6 text-2xl font-bold text-gray-900 sm:mb-8">Related Products</h2>
+          <h2 className="mb-6 text-2xl font-bold text-gray-900 sm:mb-8"><T id="txt_52faf734d757" /></h2>
           <div className="grid grid-cols-1 gap-4 sm:gap-6 md:grid-cols-3">
             {product.relatedProducts.map((related, index) => (
               <Card key={index} className="group cursor-pointer overflow-hidden transition-shadow hover:shadow-lg">
@@ -460,7 +448,7 @@ export default function ProductContent() {
                         {related.name}
                       </h3>
                       <div className="mt-2 flex items-center text-sm text-blue-600">
-                        <span>Explore {related.name}</span>
+                        <span><T id="txt_3b73900b8d29" /> {related.name}</span>
                         <ArrowRight className="w-4 h-4 ml-1" />
                       </div>
                     </div>
@@ -478,19 +466,19 @@ export default function ProductContent() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
               <div className="text-3xl font-bold text-blue-600 mb-2">25+</div>
-              <div className="text-gray-600">Years Experience</div>
+              <div className="text-gray-600"><T id="txt_dc841e4b1dd1" /></div>
             </div>
             <div>
               <div className="text-3xl font-bold text-blue-600 mb-2">1000+</div>
-              <div className="text-gray-600">Happy Clients</div>
+              <div className="text-gray-600"><T id="txt_41c78ccbf439" /></div>
             </div>
             <div>
               <div className="text-3xl font-bold text-blue-600 mb-2">50+</div>
-              <div className="text-gray-600">Countries Served</div>
+              <div className="text-gray-600"><T id="txt_05881ce8e183" /></div>
             </div>
             <div>
               <div className="text-3xl font-bold text-blue-600 mb-2">24/7</div>
-              <div className="text-gray-600">Technical Support</div>
+              <div className="text-gray-600"><T id="txt_b23a1425e7ce" /></div>
             </div>
           </div>
         </div>

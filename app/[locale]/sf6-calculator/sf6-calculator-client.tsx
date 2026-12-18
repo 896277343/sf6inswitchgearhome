@@ -1,5 +1,6 @@
 "use client";
 
+import { T } from "@/components/i18n/text";
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { Calculator, Droplets, Gauge, Ruler, ShieldAlert, Timer } from "lucide-react";
@@ -296,7 +297,7 @@ function RecoveryCalculator() {
             <Field label="Nominal recovery flow" value={flow} onChange={setFlow} suffix="m3/h" />
           </div>
           <div>
-            <p className="mb-3 text-sm font-medium text-slate-700">Equipment flow presets</p>
+            <p className="mb-3 text-sm font-medium text-slate-700"><T id="txt_47cd41fde55d" /></p>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {recoveryPresets.map((preset) => (
                 <button
@@ -310,7 +311,7 @@ function RecoveryCalculator() {
                   }`}
                 >
                   <span className="block text-sm font-semibold text-slate-950">{preset.label}</span>
-                  <span className="mt-1 block text-xs text-slate-500">{preset.flow} m3/h</span>
+                  <span className="mt-1 block text-xs text-slate-500">{preset.flow} <T id="txt_8517b9bc7305" /></span>
                   <span className="mt-1 block text-xs text-slate-500">{preset.note}</span>
                 </button>
               ))}
@@ -327,17 +328,14 @@ function RecoveryCalculator() {
       <div className="grid gap-4 lg:grid-cols-[1fr_auto] lg:items-end">
         <FormulaNote title="Formula used">
           <p>
-            Recovery time is estimated as <code>t = (V / Q) x ln(P1 / P2)</code>, where volume and flow
-            define the base exchange time and the pressure ratio defines how far the recovery process must go.
-            SF6 mass is estimated from the ideal gas relation <code>m = PVM / RT</code>.
+            <T id="txt_85c4521f3401" /> <code>t = (V / Q) x ln(P1 / P2)</code><T id="txt_fef773a7e1b1" /> <code>m = PVM / RT</code>.
           </p>
         </FormulaNote>
         <Link
           href={selectionHref(selectionMessage)}
           className="inline-flex min-h-12 items-center justify-center rounded-md bg-blue-800 px-5 py-3 text-sm font-medium text-white hover:bg-blue-700"
         >
-          Send these values for equipment selection
-        </Link>
+          <T id="txt_a4c706a3f7be" /> </Link>
       </div>
     </div>
   );
@@ -390,7 +388,7 @@ function VacuumCalculator() {
             <Field label="Field correction" value={fieldFactor} onChange={setFieldFactor} suffix="x" />
           </div>
           <div>
-            <p className="mb-3 text-sm font-medium text-slate-700">Vacuum pump presets</p>
+            <p className="mb-3 text-sm font-medium text-slate-700"><T id="txt_203213f6ab31" /></p>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {vacuumPumpPresets.map((preset) => (
                 <button
@@ -404,14 +402,14 @@ function VacuumCalculator() {
                   }`}
                 >
                   <span className="block text-sm font-semibold text-slate-950">{preset.label}</span>
-                  <span className="mt-1 block text-xs text-slate-500">{preset.speed} m3/h</span>
+                  <span className="mt-1 block text-xs text-slate-500">{preset.speed} <T id="txt_8517b9bc7305" /></span>
                   <span className="mt-1 block text-xs text-slate-500">{preset.note}</span>
                 </button>
               ))}
             </div>
           </div>
           <div>
-            <p className="mb-3 text-sm font-medium text-slate-700">Self-sealing connector and line bore</p>
+            <p className="mb-3 text-sm font-medium text-slate-700"><T id="txt_b75815cf8b3e" /></p>
             <div className="grid gap-3 sm:grid-cols-2">
               {vacuumLinePresets.map((preset) => (
                 <button
@@ -431,7 +429,7 @@ function VacuumCalculator() {
             </div>
           </div>
           <div>
-            <p className="mb-3 text-sm font-medium text-slate-700">Field condition</p>
+            <p className="mb-3 text-sm font-medium text-slate-700"><T id="txt_e30530277424" /></p>
             <div className="grid gap-3 sm:grid-cols-3">
               {vacuumConditionPresets.map((preset) => (
                 <button
@@ -466,18 +464,13 @@ function VacuumCalculator() {
       <div className="grid gap-4 lg:grid-cols-[1fr_auto] lg:items-end">
         <FormulaNote title="Formula used">
           <p>
-            Evacuation is calculated in pressure steps with <code>t = (V / S_eff) x ln(P1 / P2)</code>.
-            Effective speed uses the series relation <code>1 / S_eff = 1 / S_pump + 1 / C_line</code>.
-            Pump speed is reduced as pressure drops, then a field correction is applied for self-sealing
-            couplings, valves, hose bends, leakage, moisture release, and internal dead volume.
-          </p>
+            <T id="txt_58d639b47b0c" /> <code>t = (V / S_eff) x ln(P1 / P2)</code><T id="txt_7f0581b999f6" /> <code>1 / S_eff = 1 / S_pump + 1 / C_line</code><T id="txt_c89ffa38901f" /> </p>
         </FormulaNote>
         <Link
           href={selectionHref(selectionMessage)}
           className="inline-flex min-h-12 items-center justify-center rounded-md bg-blue-800 px-5 py-3 text-sm font-medium text-white hover:bg-blue-700"
         >
-          Send vacuum values for pump selection
-        </Link>
+          <T id="txt_569596ae4537" /> </Link>
       </div>
     </div>
   );
@@ -509,9 +502,7 @@ function DensityCalculator() {
       </div>
       <FormulaNote title="Formula used">
         <p>
-          Density is calculated with the ideal gas equation <code>rho = PM / RT</code>. The mass estimate
-          multiplies density by compartment volume.
-        </p>
+          <T id="txt_ebcb613d81ed" /> <code>rho = PM / RT</code><T id="txt_2d45266962c9" /> </p>
       </FormulaNote>
     </div>
   );
@@ -552,8 +543,7 @@ function HumidityCalculator() {
       </div>
       <FormulaNote title="Formula used">
         <p>
-          Dew point conversion uses saturation water vapor pressure and gas pressure. The ppmw relation uses
-          the common SF6 approximation <code>ppmv = ppmw x 8.1</code>.
+          <T id="txt_4fa26b7138a0" /> <code>ppmv = ppmw x 8.1</code>.
         </p>
       </FormulaNote>
     </div>
@@ -604,9 +594,7 @@ function LeakCalculator() {
       </div>
       <FormulaNote title="Formula used">
         <p>
-          The concentration rise is converted into leaked gas volume by <code>Vleak = delta ppm / 1,000,000 x Vfree</code>.
-          The mass flow is then estimated from SF6 density at ambient pressure.
-        </p>
+          <T id="txt_8657080c3c1e" /> <code>Vleak = delta ppm / 1,000,000 x Vfree</code><T id="txt_bd005eb0dda3" /> </p>
       </FormulaNote>
     </div>
   );
@@ -649,8 +637,8 @@ function UnitConverter() {
       </div>
       <FormulaNote title="Formula used">
         <p>
-          Unit conversion uses fixed engineering factors, including <code>1 bar = 100 kPa</code>,
-          <code>1 bar = 14.5038 psi</code>, and <code>1 L = 0.001 m3</code>.
+          <T id="txt_b26948ed23b5" /> <code>1 bar = 100 kPa</code>,
+          <code>1 bar = 14.5038 psi</code><T id="txt_4aa9bfd2f175" /> <code>1 L = 0.001 m3</code>.
         </p>
       </FormulaNote>
     </div>
@@ -691,14 +679,11 @@ export function Sf6CalculatorClient() {
               <Calculator className="h-5 w-5" />
             </div>
             <div>
-              <h2 className="text-2xl font-semibold text-slate-950">SF6 engineering calculator</h2>
+              <h2 className="text-2xl font-semibold text-slate-950"><T id="txt_e81ae051184d" /></h2>
               <p className="mt-2 max-w-3xl text-sm leading-6 text-slate-600">
-                Use these guide calculations for SF6 recovery planning, vacuum pump-down, mass estimation,
-                humidity conversion, leak testing, and common unit conversions.
-              </p>
+                <T id="txt_913ea1c057cc" /> </p>
               <p className="mt-2 max-w-3xl text-sm font-medium leading-6 text-amber-700">
-                Calculation results are for reference only. Please confirm with actual equipment parameters and site conditions.
-              </p>
+                <T id="txt_8037fc52caef" /> </p>
             </div>
           </div>
 
@@ -711,11 +696,7 @@ export function Sf6CalculatorClient() {
         </div>
 
         <div className="mt-6 rounded-md border border-amber-200 bg-amber-50 p-4 text-sm leading-6 text-amber-900">
-          Calculation results are for reference only. Real recovery and evacuation time depends on service cart
-          capacity, pump condition, hose type and length, connector bore, gas temperature, filter
-          condition, compartment geometry, moisture release, and site operating conditions. Please confirm final
-          specifications before maintenance or quotation decisions.
-        </div>
+          <T id="txt_7d958733ffbf" /> </div>
       </div>
     </section>
   );

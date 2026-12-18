@@ -1,3 +1,4 @@
+import { T } from "@/components/i18n/text";
 import Link from "next/link";
 import type { Metadata } from "next";
 
@@ -45,7 +46,7 @@ export default async function InquirySuccessPage({
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <div className="rounded-2xl bg-white p-8 shadow-sm sm:p-10">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-blue-700">
-            Inquiry {isSuccess ? "Received" : "Needs Attention"}
+            <T id="txt_0d4768c5ab5f" /> {isSuccess ? "Received" : "Needs Attention"}
           </p>
           <h1 className="mb-4 text-3xl font-bold text-gray-900 sm:text-4xl">
             {isSuccess ? "Thank you for your inquiry" : "We could not send your inquiry"}
@@ -62,11 +63,11 @@ export default async function InquirySuccessPage({
 
           <div className="grid gap-4 rounded-xl bg-gray-50 p-5 text-sm text-gray-700 sm:grid-cols-2">
             <div>
-              <p className="mb-1 font-semibold text-gray-900">Email</p>
+              <p className="mb-1 font-semibold text-gray-900"><T id="txt_969ccbd3cf63" /></p>
               <p>{siteConfig.contact.email}</p>
             </div>
             <div>
-              <p className="mb-1 font-semibold text-gray-900">Phone</p>
+              <p className="mb-1 font-semibold text-gray-900"><T id="txt_63dceb8800b2" /></p>
               <p>{siteConfig.contact.phone}</p>
             </div>
           </div>
@@ -74,18 +75,18 @@ export default async function InquirySuccessPage({
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             {productSlug ? (
               <Button asChild className="bg-blue-800 text-white hover:bg-blue-700">
-                <Link href={`/products/${productSlug}`}>Back to {product ?? "Product"}</Link>
+                <Link href={`/products/${productSlug}`}><T id="txt_cd9182ceab27" /> {product ?? "Product"}</Link>
               </Button>
             ) : (
               <Button asChild className="bg-blue-800 text-white hover:bg-blue-700">
-                <Link href="/products">Back to Products</Link>
+                <Link href="/products"><T id="txt_e21b09ebe265" /></Link>
               </Button>
             )}
             <Button asChild variant="outline">
-              <Link href="/products">Continue Browsing</Link>
+              <Link href="/products"><T id="txt_aad4931ec724" /></Link>
             </Button>
             <Button asChild variant="outline">
-              <Link href="/contact">Open Contact Page</Link>
+              <Link href="/contact"><T id="txt_1ac282f02ec0" /></Link>
             </Button>
           </div>
         </div>

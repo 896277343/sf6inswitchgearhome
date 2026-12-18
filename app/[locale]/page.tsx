@@ -1,3 +1,4 @@
+import { T } from "@/components/i18n/text";
 // Next.js Imports
 import Image from "next/image";
 import Link from "next/link";
@@ -197,61 +198,59 @@ export default function Home() {
           <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
             <div className="lg:w-1/2">
               <h1 className="mb-4 text-3xl font-bold text-balance sm:mb-6 sm:text-5xl">
-                SF6 Gas Equipment Manufacturer
-              </h1>
+                <T id="txt_ed7ca7361018" /> </h1>
               <p className="mb-6 max-w-2xl text-base leading-7 text-blue-50 sm:mb-8 sm:text-xl">
-                With 25 years of experience in sulfur hexafluoride gas solutions
-              </p>
+                <T id="txt_b28119966218" /> </p>
               <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
                 <Button asChild size="lg" className="w-full bg-white text-blue-800 hover:bg-blue-50 sm:w-auto">
-                  <Link href="/contact">Get in touch</Link>
+                  <Link href="/contact"><T id="txt_115e410f01dc" /></Link>
                 </Button>
                 <Button asChild size="lg" className="w-full border border-white bg-transparent hover:bg-white/10 sm:w-auto">
-                  <Link href="/about">About our SF6 solutions</Link>
+                  <Link href="/about"><T id="txt_01f6f073d675" /></Link>
                 </Button>
               </div>
               <ul className="mt-5 grid grid-cols-1 gap-2 text-sm text-blue-50 sm:hidden">
                 <li className="flex items-center gap-2">
                   <span aria-hidden="true" className="mt-0.5 h-2 w-2 shrink-0 rounded-full bg-white/80" />
-                  <span>Leak detection and room monitoring</span>
+                  <span><T id="txt_f6a366e2a81b" /></span>
                 </li>
                 <li className="flex items-center gap-2">
                   <span aria-hidden="true" className="mt-0.5 h-2 w-2 shrink-0 rounded-full bg-white/80" />
-                  <span>Recovery, purification, and refilling systems</span>
+                  <span><T id="txt_fe6415ff8ca4" /></span>
                 </li>
                 <li className="flex items-center gap-2">
                   <span aria-hidden="true" className="mt-0.5 h-2 w-2 shrink-0 rounded-full bg-white/80" />
-                  <span>25 years of SF6 lifecycle experience</span>
+                  <span><T id="txt_2324b47d4b90" /></span>
                 </li>
               </ul>
             </div>
             <div className="hidden lg:block lg:w-1/2">
               <div className="rounded-lg bg-white/10 p-5 shadow-sm sm:p-6">
-                <h2 className="mb-3 text-lg font-semibold sm:mb-4 sm:text-xl">Full Lifecycle of SF6 Gas Solution</h2>
+                <h2 className="mb-3 text-lg font-semibold sm:mb-4 sm:text-xl"><T id="txt_b460ddc2aaf2" /></h2>
                 <ul className="space-y-2.5 sm:space-y-3">
                   <li className="flex items-center gap-2">
                     <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full bg-white/85" />
-                    <span>SF6 Sensor</span>
+                    <span><T id="txt_438928e37620" /></span>
                   </li>
                   <li className="flex items-center gap-2">
                     <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full bg-white/85" />
-                    <span>SF6 Regeneration</span>
+                    <span><T id="txt_27adf423104a" /></span>
                   </li>
                   <li className="flex items-center gap-2">
                     <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full bg-white/85" />
-                    <span>SF6 Gas Analyzer</span>
+                    <span><T id="txt_bf19ad5ed7c0" /></span>
                   </li>
                   <li className="flex items-center gap-2">
                     <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full bg-white/85" />
-                    <span>SF6 Gas Detector</span>
+                    <span><T id="txt_4d15dc29d84b" /></span>
                   </li>
                   <li className="flex items-center gap-2">
                     <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full bg-white/85" />
-                    <span>SF6 Gas Handling</span>
+                    <span><T id="txt_f4418b4ff2c4" /></span>
                   </li>
                   <li className="flex items-center gap-2">
                     <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full bg-white/85" />
-                    <span>SF6 Gas Management</span>
+                    <span><T id="txt_b7061c773448" /></span>
                   </li>
                 </ul>
               </div>
@@ -263,23 +262,23 @@ export default function Home() {
       {/* Company Info Section */}
       <section className="defer-section bg-gray-50 py-14 sm:py-16">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="sr-only">Company highlights</h2>
+          <h2 className="sr-only"><T id="txt_4d6ce3ef89a8" /></h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <p className="mb-2 text-3xl font-bold text-blue-800">300,000+</p>
-              <p className="text-gray-600">Square meters industrial park</p>
+              <p className="text-gray-600"><T id="txt_8a31ff3f0055" /></p>
             </div>
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <p className="mb-2 text-3xl font-bold text-blue-800">500+</p>
-              <p className="text-gray-600">Employees</p>
+              <p className="text-gray-600"><T id="txt_c98270317b51" /></p>
             </div>
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-              <p className="mb-2 text-3xl font-bold text-blue-800">4 tons</p>
-              <p className="text-gray-600">Reuse of SF6 gas per year</p>
+              <p className="mb-2 text-3xl font-bold text-blue-800"><T id="txt_8ad806721d83" /></p>
+              <p className="text-gray-600"><T id="txt_4c1516d7491b" /></p>
             </div>
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <p className="mb-2 text-3xl font-bold text-blue-800">99.7+%</p>
-              <p className="text-gray-600">Recycling rate</p>
+              <p className="text-gray-600"><T id="txt_5361429582ef" /></p>
             </div>
           </div>
         </div>
@@ -289,11 +288,9 @@ export default function Home() {
       <section id="products" className="defer-section py-16 sm:py-20">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4">Our Products</h2>
+            <h2 className="text-3xl font-bold mb-4"><T id="txt_cfbc30ff73a2" /></h2>
             <p className="text-gray-600 max-w-3xl mx-auto">
-              Explore core SF6 gas equipment categories for leak detection, safety monitoring, testing,
-              filling, handling, and regeneration workflows.
-            </p>
+              <T id="txt_cd74c863aeed" /> </p>
           </div>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {homepageProducts.map((product) => (
@@ -310,8 +307,7 @@ export default function Home() {
           <div className="mt-8 flex justify-center">
             <Button asChild size="lg" variant="outline" className="min-w-44">
               <Link href="/products">
-                Browse SF6 gas equipment
-                <ChevronRight size={16} className="ml-2" />
+                <T id="txt_55990a2b1993" /> <ChevronRight size={16} className="ml-2" />
               </Link>
             </Button>
           </div>
@@ -322,11 +318,9 @@ export default function Home() {
       <section id="projects" className="defer-section bg-gray-50 py-16 sm:py-20">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4">Our Projects</h2>
+            <h2 className="text-3xl font-bold mb-4"><T id="txt_1fc3c80c069c" /></h2>
             <p className="text-gray-600 max-w-3xl mx-auto">
-              Review project references that show how our SF6 handling, monitoring, and service equipment is used
-              in underground substations, GIS manufacturing, and other high-voltage applications.
-            </p>
+              <T id="txt_55a7d338d18d" /> </p>
           </div>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             {homepageProjects.map((project) => (
@@ -342,8 +336,7 @@ export default function Home() {
           <div className="mt-8 flex justify-center">
             <Button asChild size="lg" variant="outline" className="min-w-44">
               <Link href="/projects">
-                Explore SF6 project references
-                <ChevronRight size={16} className="ml-2" />
+                <T id="txt_bb574dbf6769" /> <ChevronRight size={16} className="ml-2" />
               </Link>
             </Button>
           </div>
@@ -353,11 +346,9 @@ export default function Home() {
       <section className="defer-section border-y bg-white py-16 sm:py-20">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4">Popular SF6 resources</h2>
+            <h2 className="text-3xl font-bold mb-4"><T id="txt_54a35f3fbd50" /></h2>
             <p className="text-gray-600 max-w-3xl mx-auto">
-              Start with the pages buyers, maintenance teams, and engineering users usually need first when
-              evaluating SF6 gas handling equipment.
-            </p>
+              <T id="txt_2c86568252b2" /> </p>
           </div>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             {homepageResources.map((resource) => (
@@ -371,7 +362,7 @@ export default function Home() {
                 </h3>
                 <p className="mb-4 text-sm leading-6 text-slate-600">{resource.description}</p>
                 <div className="flex items-center gap-2 text-sm font-semibold text-blue-800">
-                  Open resource <ChevronRight size={16} className="transition-transform group-hover:translate-x-1" />
+                  <T id="txt_a91b18cba496" /> <ChevronRight size={16} className="transition-transform group-hover:translate-x-1" />
                 </div>
               </Link>
             ))}
@@ -383,43 +374,37 @@ export default function Home() {
       <section id="about" className="defer-section py-16 sm:py-20">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4">About Us</h2>
+            <h2 className="text-3xl font-bold mb-4"><T id="txt_5d8c71abc527" /></h2>
             <p className="text-gray-600 max-w-3xl mx-auto">
-              With 25 years of experience in SF6 gas equipment manufacturing, we are experts in sulfur hexafluoride gas solutions. Our commitment to quality and innovation has made us a trusted partner for businesses worldwide.
-            </p>
+              <T id="txt_25291e4af6b6" /> </p>
           </div>
           <div className="rounded-lg bg-gray-50 p-6 sm:p-8">
             <div className="grid gap-5 md:grid-cols-2">
               <div className="rounded-lg bg-white p-5 shadow-sm">
-                <h3 className="mb-2 text-lg font-semibold">Manufacturing Focus</h3>
+                <h3 className="mb-2 text-lg font-semibold"><T id="txt_45610fa4d5d0" /></h3>
                 <p className="text-sm leading-6 text-gray-600 sm:text-base">
-                  Dedicated to SF6 leak detection, monitoring, handling, purification, and lifecycle support for power-industry applications.
-                </p>
+                  <T id="txt_6edc74515fb1" /> </p>
               </div>
               <div className="rounded-lg bg-white p-5 shadow-sm">
-                <h3 className="mb-2 text-lg font-semibold">Global Service</h3>
+                <h3 className="mb-2 text-lg font-semibold"><T id="txt_a19ac21bd538" /></h3>
                 <p className="text-sm leading-6 text-gray-600 sm:text-base">
-                  Supporting utilities, OEMs, and engineering teams with equipment selection, delivery, and technical coordination.
-                </p>
+                  <T id="txt_afa42083458f" /> </p>
               </div>
               <div className="rounded-lg bg-white p-5 shadow-sm">
-                <h3 className="mb-2 text-lg font-semibold">Quality Assurance</h3>
+                <h3 className="mb-2 text-lg font-semibold"><T id="txt_49252934c11d" /></h3>
                 <p className="text-sm leading-6 text-gray-600 sm:text-base">
-                  Built around reliable performance, stable supply, and practical solutions for demanding substation workflows.
-                </p>
+                  <T id="txt_5a7df5f85250" /> </p>
               </div>
               <div className="rounded-lg bg-white p-5 shadow-sm">
-                <h3 className="mb-2 text-lg font-semibold">Sustainability</h3>
+                <h3 className="mb-2 text-lg font-semibold"><T id="txt_3d21775cd600" /></h3>
                 <p className="text-sm leading-6 text-gray-600 sm:text-base">
-                  Focused on safer SF6 management and more efficient recovery and reuse across the gas lifecycle.
-                </p>
+                  <T id="txt_5df7bcd7e894" /> </p>
               </div>
             </div>
             <div className="mt-8 flex justify-center">
               <Button asChild size="lg" variant="outline" className="min-w-44">
                 <Link href="/about">
-                  See our SF6 company profile
-                  <ChevronRight size={16} className="ml-2" />
+                  <T id="txt_eea0b291b6e4" /> <ChevronRight size={16} className="ml-2" />
                 </Link>
               </Button>
             </div>
@@ -432,10 +417,9 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl rounded-2xl bg-white/10 p-6 shadow-sm sm:p-8">
             <div className="text-center">
-              <h2 className="mb-4 text-3xl font-bold">Get in touch</h2>
+              <h2 className="mb-4 text-3xl font-bold"><T id="txt_115e410f01dc" /></h2>
               <p className="mx-auto mb-8 max-w-2xl text-blue-50">
-                Contact us for SF6 leak detection, monitoring, recovery, purification, and gas handling solutions.
-              </p>
+                <T id="txt_a164bf5dc05a" /> </p>
             </div>
             <div className="grid gap-4 sm:grid-cols-2">
               <div className="rounded-lg bg-white/8 p-4">
@@ -465,10 +449,10 @@ export default function Home() {
             </div>
             <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
               <Button asChild size="lg" className="bg-white text-blue-800 hover:bg-blue-50">
-                <Link href="/contact">Open contact page</Link>
+                <Link href="/contact"><T id="txt_2c3d7cf958aa" /></Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="border-white bg-transparent text-white hover:bg-white/10 hover:text-white">
-                <Link href="/products">Browse products</Link>
+                <Link href="/products"><T id="txt_0f96c11707fe" /></Link>
               </Button>
             </div>
           </div>
@@ -514,7 +498,7 @@ const ProductCard = ({
       </h3>
       <p className="mb-5 text-sm leading-6 text-slate-600">{description}</p>
       <div className="flex items-center gap-2 text-sm font-semibold text-blue-800">
-        Explore {title} <ChevronRight size={16} className="transition-transform group-hover:translate-x-1" />
+        <T id="txt_3b73900b8d29" /> {title} <ChevronRight size={16} className="transition-transform group-hover:translate-x-1" />
       </div>
     </Link>
   );
@@ -548,7 +532,7 @@ const ProjectCard = ({
       <h3 className="text-xl font-semibold mb-3 text-blue-800">{title}</h3>
       <p className="text-gray-600 mb-4">{description}</p>
       <Link href={href} className="text-blue-800 font-medium flex items-center gap-2">
-        Read this SF6 project <ChevronRight size={16} />
+        <T id="txt_6c8de6988463" /> <ChevronRight size={16} />
       </Link>
     </div>
   );

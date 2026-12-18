@@ -1,3 +1,4 @@
+import { T } from "@/components/i18n/text";
 import Link from "next/link";
 
 type ProductBuyerGuideProps = {
@@ -20,35 +21,26 @@ export function ProductBuyerGuide({
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
           <div>
             <h2 className="mb-4 text-2xl font-bold text-slate-900 sm:text-3xl">
-              What Is {name} Used For?
-            </h2>
+              <T id="txt_990b616fffb0" /> {name} <T id="txt_1e489684f14e" /> </h2>
             <p className="mb-4 text-base leading-7 text-slate-600">
-              {name} ({model}) is selected for {primaryApplication.toLowerCase()} and related SF6 gas
-              work where stable performance, clear specifications, and practical field support matter.
-            </p>
+              {name} ({model}<T id="txt_5826e21dad46" /> {primaryApplication.toLowerCase()} <T id="txt_49e576633bee" /> </p>
             <p className="text-base leading-7 text-slate-600">
-              Typical applications include {highlightedApplications}. Use the specifications, applications,
-              and FAQ on this page to compare whether this model fits your switchgear, GIS, or substation
-              maintenance workflow before requesting a quotation or technical discussion.
-            </p>
+              <T id="txt_9d821fc1d670" /> {highlightedApplications}<T id="txt_ce2b56a1d279" /> </p>
           </div>
 
           <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
             <h3 className="mb-4 text-lg font-semibold text-slate-900">
-              Next Step for Buyers
-            </h3>
+              <T id="txt_077227716d3e" /> </h3>
             <ul className="space-y-3 text-slate-600">
-              <li>Review the specifications and applications below to confirm fit.</li>
-              <li>Use the inquiry form for pricing, lead time, and configuration details.</li>
+              <li><T id="txt_05c40400da51" /></li>
+              <li><T id="txt_1a2858cedba2" /></li>
               <li>
-                Compare with related equipment in our{" "}
+                <T id="txt_76019ed9718a" />{" "}
                 <Link href="/products" className="font-medium text-blue-700 hover:underline">
-                  SF6 gas equipment catalog
-                </Link>{" "}
-                or contact us through the{" "}
+                  <T id="txt_fe2e66e6e5ba" /> </Link>{" "}
+                <T id="txt_799cade94c15" />{" "}
                 <Link href="/contact" className="font-medium text-blue-700 hover:underline">
-                  SF6 equipment inquiry page
-                </Link>.
+                  <T id="txt_d8b4b6289dd5" /> </Link>.
               </li>
             </ul>
           </div>

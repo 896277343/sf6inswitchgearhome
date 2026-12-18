@@ -1,5 +1,6 @@
 'use client';
 
+import { T } from "@/components/i18n/text";
 import { siteConfig } from "@/site.config";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -126,11 +127,11 @@ export default function ProjectContent() {
           <Breadcrumb>
             <BreadcrumbList>
               <BreadcrumbItem>
-                <BreadcrumbLink href="/">Home</BreadcrumbLink>
+                <BreadcrumbLink href="/"><T id="txt_3a78695388b3" /></BreadcrumbLink>
               </BreadcrumbItem>
               <BreadcrumbSeparator />
               <BreadcrumbItem>
-                <BreadcrumbLink href="/projects">Projects</BreadcrumbLink>
+                <BreadcrumbLink href="/projects"><T id="txt_04e2a9728af7" /></BreadcrumbLink>
               </BreadcrumbItem>
               <BreadcrumbSeparator />
               <BreadcrumbItem>
@@ -185,33 +186,33 @@ export default function ProjectContent() {
 
               {/* Project Details */}
               <div className="space-y-3">
-                <h3 className="font-semibold text-gray-900">Project Details</h3>
+                <h3 className="font-semibold text-gray-900"><T id="txt_2ca4637a5b8a" /></h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="flex items-start gap-2 text-gray-600">
                     <MapPin className="w-5 h-5 text-blue-500 flex-shrink-0 mt-0.5" />
                     <div>
-                      <span className="text-sm text-gray-500">Location</span>
+                      <span className="text-sm text-gray-500"><T id="txt_15b61974b270" /></span>
                       <p className="font-semibold">{project.projectDetails.location}</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-2 text-gray-600">
                     <Calendar className="w-5 h-5 text-blue-500 flex-shrink-0 mt-0.5" />
                     <div>
-                      <span className="text-sm text-gray-500">Completion Date</span>
+                      <span className="text-sm text-gray-500"><T id="txt_42581ce32a5d" /></span>
                       <p className="font-semibold">{project.projectDetails.completionDate}</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-2 text-gray-600">
                     <Users className="w-5 h-5 text-blue-500 flex-shrink-0 mt-0.5" />
                     <div>
-                      <span className="text-sm text-gray-500">Client</span>
+                      <span className="text-sm text-gray-500"><T id="txt_0c77fe09ab33" /></span>
                       <p className="font-semibold">{project.projectDetails.client}</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-2 text-gray-600">
                     <FileText className="w-5 h-5 text-blue-500 flex-shrink-0 mt-0.5" />
                     <div>
-                      <span className="text-sm text-gray-500">Scope</span>
+                      <span className="text-sm text-gray-500"><T id="txt_b073f6c68ef8" /></span>
                       <p className="font-semibold">{project.projectDetails.scope}</p>
                     </div>
                   </div>
@@ -220,7 +221,7 @@ export default function ProjectContent() {
 
               {/* Key Features */}
               <div className="space-y-3">
-                <h3 className="font-semibold text-gray-900">Key Features</h3>
+                <h3 className="font-semibold text-gray-900"><T id="txt_1d4105a0707d" /></h3>
                 <ul className="space-y-2">
                   {project.features.slice(0, 4).map((feature, index) => (
                     <li key={index} className="flex items-start gap-2 text-gray-600">
@@ -240,8 +241,7 @@ export default function ProjectContent() {
                 >
                   <a href="#inquiry">
                     <MessageSquare className="w-5 h-5 mr-2" />
-                    Get Project Details
-                  </a>
+                    <T id="txt_76aea89f0bab" /> </a>
                 </Button>
                 <Button 
                   size="lg" 
@@ -251,8 +251,7 @@ export default function ProjectContent() {
                 >
                   <a href="#contact">
                     <Phone className="w-5 h-5 mr-2" />
-                    Contact Us
-                  </a>
+                    <T id="txt_98b67063cf8e" /> </a>
                 </Button>
               </div>
             </div>
@@ -266,11 +265,9 @@ export default function ProjectContent() {
           <div className="text-center mb-8">
             <h2 className="text-3xl font-bold text-gray-900 mb-2 flex items-center justify-center gap-2">
               <Video className="w-6 h-6" />
-              Project Introduction Video
-            </h2>
+              <T id="txt_396a2a188413" /> </h2>
             <p className="text-gray-600 max-w-3xl mx-auto">
-              Watch our video to learn more about the SF6 gas handling solutions for underground substations
-            </p>
+              <T id="txt_14cabbd37311" /> </p>
           </div>
           <div className="bg-white rounded-lg shadow-sm overflow-hidden">
             <div className="aspect-video">
@@ -298,20 +295,13 @@ export default function ProjectContent() {
                 <CardContent className="p-6">
                   <h2 className="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-2">
                     <FileText className="w-6 h-6" />
-                    Project Description
-                  </h2>
+                    <T id="txt_a8474957b751" /> </h2>
                   <div className="prose max-w-none text-gray-600 space-y-4">
                     <p>
-                      The {project.name} project provides comprehensive SF6 gas handling solutions for underground substations. 
-                      As urban areas continue to expand, underground substations are becoming increasingly important for 
-                      efficient power distribution in limited space.
-                    </p>
+                      <T id="txt_b344d80e24a3" /> {project.name} <T id="txt_8a1236376cc7" /> </p>
                     <p>
-                      This project focuses on the safe and efficient management of SF6 gas in confined underground spaces, 
-                      where proper monitoring and safety measures are critical. Our solution includes advanced gas detection, 
-                      monitoring systems, and safety protocols to ensure optimal performance and protect personnel.
-                    </p>
-                    <h3 className="text-lg font-semibold text-gray-900 mt-6">Key Benefits</h3>
+                      <T id="txt_ced46124f5b1" /> </p>
+                    <h3 className="text-lg font-semibold text-gray-900 mt-6"><T id="txt_9eed7875012f" /></h3>
                     <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
                       {project.features.map((feature, index) => (
                         <li key={index} className="flex items-start gap-2">
@@ -329,8 +319,7 @@ export default function ProjectContent() {
                 <CardContent className="p-6">
                   <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-2">
                     <Zap className="w-6 h-6" />
-                    Technical Specifications
-                  </h2>
+                    <T id="txt_5e26d86f5957" /> </h2>
                   <div className="overflow-x-auto">
                     <table className="w-full">
                       <tbody className="divide-y divide-gray-200">
@@ -355,8 +344,7 @@ export default function ProjectContent() {
                 <CardContent className="p-6">
                   <h2 className="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-2">
                     <Shield className="w-6 h-6" />
-                    Applications
-                  </h2>
+                    <T id="txt_98e33b0f3104" /> </h2>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     {project.applications.map((app, index) => (
                       <div key={index} className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg">
@@ -374,8 +362,7 @@ export default function ProjectContent() {
               <Card id="inquiry" className="sticky top-24">
                 <CardContent className="p-6">
                   <h3 className="text-xl font-bold text-gray-900 mb-4">
-                    Get Project Details
-                  </h3>
+                    <T id="txt_76aea89f0bab" /> </h3>
                   <form 
                     method="POST" 
                     action="/api/inquiry"
@@ -391,7 +378,7 @@ export default function ProjectContent() {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <div>
                         <label className="block text-sm font-medium text-gray-700 mb-1">
-                          Your Name <span className="text-red-500">*</span>
+                          <T id="txt_9cd26bee4d76" /> <span className="text-red-500">*</span>
                         </label>
                         <input
                           type="text"
@@ -403,7 +390,7 @@ export default function ProjectContent() {
                       </div>
                       <div>
                         <label className="block text-sm font-medium text-gray-700 mb-1">
-                          Email <span className="text-red-500">*</span>
+                          <T id="txt_969ccbd3cf63" /> <span className="text-red-500">*</span>
                         </label>
                         <input
                           type="email"
@@ -416,7 +403,7 @@ export default function ProjectContent() {
                     </div>
                     <div>
                       <label className="block text-sm font-medium text-gray-700 mb-1">
-                        Message <span className="text-red-500">*</span>
+                        <T id="txt_2f77668a9dfb" /> <span className="text-red-500">*</span>
                       </label>
                       <textarea
                         name="content"
@@ -429,13 +416,12 @@ export default function ProjectContent() {
                     
                     <Button type="submit" className="w-full bg-blue-600 hover:bg-blue-700">
                       <MessageSquare className="w-4 h-4 mr-2" />
-                      Send Inquiry
-                    </Button>
+                      <T id="txt_942821724cf9" /> </Button>
                   </form>
 
                   {/* Contact Info */}
                   <div id="contact" className="mt-6 pt-6 border-t space-y-3">
-                    <h4 className="font-semibold text-gray-900">Contact Information</h4>
+                    <h4 className="font-semibold text-gray-900"><T id="txt_7c01aec3b1d2" /></h4>
                     <div className="flex items-center gap-3 text-gray-600">
                       <Phone className="w-5 h-5 text-blue-500" />
                       <span>{siteConfig.contact.phone}</span>
@@ -459,7 +445,7 @@ export default function ProjectContent() {
       {/* Related Projects */}
       <section className="py-12 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-8">Related Projects</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-8"><T id="txt_a5bce9904321" /></h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {project.relatedProjects.map((related, index) => (
               <Card key={index} className="group cursor-pointer hover:shadow-lg transition-shadow">
@@ -468,7 +454,7 @@ export default function ProjectContent() {
                     {related.name}
                   </h3>
                   <div className="flex items-center text-blue-600 text-sm">
-                    <span>View Project</span>
+                    <span><T id="txt_d0290f531641" /></span>
                     <ArrowRight className="w-4 h-4 ml-1" />
                   </div>
                 </CardContent>
@@ -484,19 +470,19 @@ export default function ProjectContent() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
               <div className="text-3xl font-bold text-blue-600 mb-2">25+</div>
-              <div className="text-gray-600">Years Experience</div>
+              <div className="text-gray-600"><T id="txt_dc841e4b1dd1" /></div>
             </div>
             <div>
               <div className="text-3xl font-bold text-blue-600 mb-2">1000+</div>
-              <div className="text-gray-600">Happy Clients</div>
+              <div className="text-gray-600"><T id="txt_41c78ccbf439" /></div>
             </div>
             <div>
               <div className="text-3xl font-bold text-blue-600 mb-2">50+</div>
-              <div className="text-gray-600">Countries Served</div>
+              <div className="text-gray-600"><T id="txt_05881ce8e183" /></div>
             </div>
             <div>
               <div className="text-3xl font-bold text-blue-600 mb-2">24/7</div>
-              <div className="text-gray-600">Technical Support</div>
+              <div className="text-gray-600"><T id="txt_b23a1425e7ce" /></div>
             </div>
           </div>
         </div>

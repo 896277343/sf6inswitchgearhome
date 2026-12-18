@@ -1,3 +1,4 @@
+import { T } from "@/components/i18n/text";
 // Next.js Imports
 import Image from "next/image";
 import Link from "next/link";
@@ -299,35 +300,30 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
           <Breadcrumb className="relative mb-8 text-white/80">
             <BreadcrumbList>
               <BreadcrumbItem>
-                <BreadcrumbLink href="/" className="text-white/80 hover:text-white">Home</BreadcrumbLink>
+                <BreadcrumbLink href="/" className="text-white/80 hover:text-white"><T id="txt_3a78695388b3" /></BreadcrumbLink>
               </BreadcrumbItem>
               <BreadcrumbSeparator className="text-white/50" />
               <BreadcrumbItem>
-                <BreadcrumbPage className="text-white">Products</BreadcrumbPage>
+                <BreadcrumbPage className="text-white"><T id="txt_4edc8bfafc6b" /></BreadcrumbPage>
               </BreadcrumbItem>
             </BreadcrumbList>
           </Breadcrumb>
           
           <div className="relative mx-auto max-w-4xl text-center">
             <div className="mb-5 inline-flex rounded-full border border-white/15 bg-white/10 px-4 py-1.5 text-sm font-medium uppercase tracking-[0.18em] text-blue-100 backdrop-blur-sm">
-              SF6 Product Portfolio
-            </div>
+              <T id="txt_fba4b6bc7b34" /> </div>
             <h1 className="mb-5 text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-              SF6 Gas Equipment Products
-            </h1>
+              <T id="txt_4170f7f5bfa0" /> </h1>
             <p className="mx-auto mb-8 max-w-3xl text-lg leading-8 text-blue-50/90 sm:text-xl">
-              Explore dependable SF6 detection, monitoring, handling, recovery, and regeneration equipment designed for utilities, OEMs, and field service teams.
-            </p>
+              <T id="txt_b82bb9335f10" /> </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Button asChild className="bg-white text-slate-950 hover:bg-blue-50 text-lg px-8 py-6 shadow-lg shadow-blue-950/20">
                 <Link href="#send-message">
-                  Request a Quote
-                </Link>
+                  <T id="txt_27a97907f0f3" /> </Link>
               </Button>
               <Button asChild className="bg-transparent border border-white/70 hover:bg-white/10 text-lg px-8 py-6">
                 <Link href="#send-message">
-                  Contact Sales
-                </Link>
+                  <T id="txt_484aa053905e" /> </Link>
               </Button>
             </div>
           </div>
@@ -338,10 +334,9 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
       <section className="py-14 lg:py-16">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-bold mb-4">Our Products</h2>
+            <h2 className="text-3xl font-bold mb-4"><T id="txt_cfbc30ff73a2" /></h2>
             <p className="text-gray-600 max-w-3xl mx-auto">
-              Comprehensive range of SF6 gas equipment for various industrial applications
-            </p>
+              <T id="txt_6bf751e5b186" /> </p>
           </div>
           
           <div className="space-y-14 lg:space-y-16">
@@ -372,29 +367,24 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
               <div className="absolute bottom-0 left-0 h-40 w-40 rounded-full bg-cyan-300/10 blur-3xl" />
               <div className="relative">
                 <div className="mb-4 inline-flex rounded-full border border-white/15 bg-white/10 px-3 py-1 text-sm font-medium uppercase tracking-[0.18em] text-blue-100">
-                  Why Choose Us
-                </div>
+                  <T id="txt_8f655d57fde3" /> </div>
                 <h2 className="mb-4 text-3xl font-bold leading-tight sm:text-[2.1rem]">
-                  Why Teams Choose Our SF6 Equipment
-                </h2>
+                  <T id="txt_0f07f016140f" /> </h2>
                 <p className="max-w-lg text-base leading-7 text-blue-100/90">
-                  Built for substations, OEMs, and service teams that need reliable SF6 detection, handling, recovery, and regeneration in daily operations.
-                </p>
+                  <T id="txt_bc7c86922d12" /> </p>
               </div>
               <div className="relative mt-8 grid gap-5 sm:grid-cols-2">
                 <div className="rounded-3xl border border-white/10 bg-white/8 p-5 backdrop-blur-sm">
                   <div className="text-3xl font-bold">25+</div>
-                  <div className="mt-2 text-sm uppercase tracking-[0.14em] text-blue-100/70">Years in SF6 solutions</div>
+                  <div className="mt-2 text-sm uppercase tracking-[0.14em] text-blue-100/70"><T id="txt_b63cf93dd479" /></div>
                   <p className="mt-3 text-sm leading-6 text-blue-100/80">
-                    Experience across monitoring, service, recovery, and gas lifecycle support for high-voltage applications.
-                  </p>
+                    <T id="txt_72bdda7cb023" /> </p>
                 </div>
                 <div className="rounded-3xl border border-white/10 bg-white/8 p-5 backdrop-blur-sm">
                   <div className="text-3xl font-bold">24/7</div>
-                  <div className="mt-2 text-sm uppercase tracking-[0.14em] text-blue-100/70">Support for critical tasks</div>
+                  <div className="mt-2 text-sm uppercase tracking-[0.14em] text-blue-100/70"><T id="txt_c97f66d4f133" /></div>
                   <p className="mt-3 text-sm leading-6 text-blue-100/80">
-                    Practical response for urgent service scenarios where uptime, safety, and fast gas handling matter most.
-                  </p>
+                    <T id="txt_3f0dacbaf17d" /> </p>
                 </div>
               </div>
             </div>
@@ -431,20 +421,17 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
       <section className="py-20 bg-blue-800 text-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold mb-6">Ready to Improve Your SF6 Gas Management?</h2>
+            <h2 className="text-3xl font-bold mb-6"><T id="txt_74797ba677bf" /></h2>
             <p className="text-xl mb-8 opacity-90">
-              Contact us today to learn more about our SF6 gas equipment and how we can help you optimize your operations.
-            </p>
+              <T id="txt_d17b34d408e3" /> </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Button asChild className="bg-white text-blue-800 hover:bg-blue-50 text-lg px-8 py-6">
                 <Link href="#send-message">
-                  Get a Free Quote
-                </Link>
+                  <T id="txt_9cb201badd11" /> </Link>
               </Button>
               <Button asChild className="bg-transparent border border-white hover:bg-white/10 text-lg px-8 py-6">
                 <Link href="#send-message">
-                  Speak with an Expert
-                </Link>
+                  <T id="txt_65b541dc4a91" /> </Link>
               </Button>
             </div>
           </div>
@@ -455,10 +442,9 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
       <section id="send-message" className="py-20 bg-gray-50 scroll-mt-24">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4">Contact Us</h2>
+            <h2 className="text-3xl font-bold mb-4"><T id="txt_98b67063cf8e" /></h2>
             <p className="text-gray-600 max-w-3xl mx-auto">
-              Have questions about our products? Our team of experts is ready to help.
-            </p>
+              <T id="txt_92d203ad9080" /> </p>
           </div>
           
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
@@ -490,7 +476,7 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
-                    <label className="block mb-2 font-medium text-gray-700">Name</label>
+                    <label className="block mb-2 font-medium text-gray-700"><T id="txt_dcd1d5223f73" /></label>
                     <input 
                       type="text" 
                       name="name"
@@ -501,7 +487,7 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
                     />
                   </div>
                   <div>
-                    <label className="block mb-2 font-medium text-gray-700">Email</label>
+                    <label className="block mb-2 font-medium text-gray-700"><T id="txt_969ccbd3cf63" /></label>
                     <input 
                       type="email" 
                       name="email"
@@ -513,7 +499,7 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
                   </div>
                 </div>
                 <div>
-                  <label className="block mb-2 font-medium text-gray-700">Message</label>
+                  <label className="block mb-2 font-medium text-gray-700"><T id="txt_2f77668a9dfb" /></label>
                   <textarea 
                     name="content"
                     id="content"
@@ -524,14 +510,13 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
                   ></textarea>
                 </div>
                 <Button className="w-full bg-blue-800 hover:bg-blue-700 text-white py-3">
-                  Send Message
-                </Button>
+                  <T id="txt_0fe0571facd9" /> </Button>
               </form>
             </div>
             
             <div>
               <div className="bg-white p-8 rounded-lg shadow-sm mb-8">
-                <h3 className="text-2xl font-semibold mb-6">Contact Information</h3>
+                <h3 className="text-2xl font-semibold mb-6"><T id="txt_7c01aec3b1d2" /></h3>
                 <div className="space-y-4">
                   <div className="flex items-center gap-3">
                     <Globe size={24} className="text-blue-800" />
@@ -549,27 +534,27 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
               </div>
               
               <div className="bg-white p-8 rounded-lg shadow-sm">
-                <h3 className="text-2xl font-semibold mb-6">Why Choose {siteConfig.brand.legalName}</h3>
+                <h3 className="text-2xl font-semibold mb-6"><T id="txt_bd224236c9c7" /> {siteConfig.brand.legalName}</h3>
                 <ul className="space-y-3">
                   <li className="flex items-start gap-3">
                     <CheckCircle size={20} className="text-green-600 mt-1 flex-shrink-0" />
-                    <span>25 years of experience in SF6 gas solutions</span>
+                    <span><T id="txt_d1164a4f9ab6" /></span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle size={20} className="text-green-600 mt-1 flex-shrink-0" />
-                    <span>High-quality products with international certifications</span>
+                    <span><T id="txt_1aca0a59620f" /></span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle size={20} className="text-green-600 mt-1 flex-shrink-0" />
-                    <span>Expert technical support and after-sales service</span>
+                    <span><T id="txt_0583dfa4a798" /></span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle size={20} className="text-green-600 mt-1 flex-shrink-0" />
-                    <span>Competitive pricing and flexible payment options</span>
+                    <span><T id="txt_61519155322b" /></span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle size={20} className="text-green-600 mt-1 flex-shrink-0" />
-                    <span>Fast delivery and worldwide shipping</span>
+                    <span><T id="txt_6df3fd0e921d" /></span>
                   </li>
                 </ul>
               </div>
@@ -634,7 +619,7 @@ const ProductCard = ({
               className="h-auto w-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
             <div className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-slate-950/80 via-slate-950/25 to-transparent px-5 py-4 text-white">
-              <span className="text-sm font-medium tracking-wide">View {title}</span>
+              <span className="text-sm font-medium tracking-wide"><T id="txt_dcc839a4015c" /> {title}</span>
               <ChevronRight size={18} className="transition-transform duration-300 group-hover:translate-x-1" />
             </div>
           </div>
@@ -668,13 +653,11 @@ const ProductCard = ({
         <div className="flex flex-wrap gap-3 pt-2">
           <Button asChild className="bg-blue-800 hover:bg-blue-700 text-white">
             <Link href={`/products/${slug}`}>
-              View Product
-            </Link>
+              <T id="txt_7d981f45ba3b" /> </Link>
           </Button>
           <Button asChild className="bg-transparent border border-blue-800 text-blue-800 hover:bg-blue-50">
             <Link href={`/products?product=${slug}#send-message`}>
-              Request Quote
-            </Link>
+              <T id="txt_2c2266f50de0" /> </Link>
           </Button>
         </div>
       </div>

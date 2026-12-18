@@ -5,6 +5,7 @@ import "../globals.css";
 
 import { Nav } from "@/components/layout/nav";
 import { Footer } from "@/components/layout/footer";
+import { I18nProvider } from "@/components/i18n/provider";
 import { getLocaleMessages, getSiteSettings } from "@/lib/cms/storage";
 import { getLocaleMeta, isSupportedLocale } from "@/lib/i18n/locales";
 import type { Metadata } from "next";
@@ -86,25 +87,27 @@ export default async function LocaleLayout({
         >
           Skip to main content
         </a>
-        <Nav
-          locale={locale}
-          publishedLocales={settings.publishedLocales}
-          customLocales={settings.customLocales}
-          brandName={settings.brandName}
-          labels={{
-            home: t["nav.home"],
-            products: t["nav.products"],
-            tools: t["nav.tools"],
-            blog: t["nav.blog"],
-            projects: t["nav.projects"],
-            about: t["nav.about"],
-            contact: t["nav.contact"],
-            cta: t["nav.cta"],
-            language: t["nav.language"],
-          }}
-        />
-        <main id="main-content">{children}</main>
-        <Footer locale={locale} settings={settings} t={t} />
+        <I18nProvider locale={locale} messages={t}>
+          <Nav
+            locale={locale}
+            publishedLocales={settings.publishedLocales}
+            customLocales={settings.customLocales}
+            brandName={settings.brandName}
+            labels={{
+              home: t["nav.home"],
+              products: t["nav.products"],
+              tools: t["nav.tools"],
+              blog: t["nav.blog"],
+              projects: t["nav.projects"],
+              about: t["nav.about"],
+              contact: t["nav.contact"],
+              cta: t["nav.cta"],
+              language: t["nav.language"],
+            }}
+          />
+          <main id="main-content">{children}</main>
+          <Footer locale={locale} settings={settings} t={t} />
+        </I18nProvider>
 
         {primaryGtagId && (
           <>

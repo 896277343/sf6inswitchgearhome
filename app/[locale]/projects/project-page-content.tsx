@@ -1,3 +1,4 @@
+import { T } from "@/components/i18n/text";
 import Image from "next/image";
 import Link from "next/link";
 import Script from "next/script";
@@ -34,11 +35,11 @@ export function ProjectPageContent({ project }: { project: ProjectCaseStudy }) {
           <Breadcrumb>
             <BreadcrumbList>
               <BreadcrumbItem>
-                <BreadcrumbLink href="/">Home</BreadcrumbLink>
+                <BreadcrumbLink href="/"><T id="txt_3a78695388b3" /></BreadcrumbLink>
               </BreadcrumbItem>
               <BreadcrumbSeparator />
               <BreadcrumbItem>
-                <BreadcrumbLink href="/projects">Projects</BreadcrumbLink>
+                <BreadcrumbLink href="/projects"><T id="txt_04e2a9728af7" /></BreadcrumbLink>
               </BreadcrumbItem>
               <BreadcrumbSeparator />
               <BreadcrumbItem>
@@ -53,8 +54,7 @@ export function ProjectPageContent({ project }: { project: ProjectCaseStudy }) {
         <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:px-8">
           <div>
             <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-blue-700">
-              Project Case Study
-            </p>
+              <T id="txt_d3dbd0f195b4" /> </p>
             <h1 className="mb-5 text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl">
               {project.name}
             </h1>
@@ -64,10 +64,10 @@ export function ProjectPageContent({ project }: { project: ProjectCaseStudy }) {
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Button asChild className="bg-blue-800 text-white hover:bg-blue-700">
-                <Link href="/contact">Discuss This Project</Link>
+                <Link href="/contact"><T id="txt_f352922c62ce" /></Link>
               </Button>
               <Button asChild variant="outline">
-                <Link href="/products">View Related Products</Link>
+                <Link href="/products"><T id="txt_9d3a026e962b" /></Link>
               </Button>
             </div>
           </div>
@@ -97,7 +97,7 @@ export function ProjectPageContent({ project }: { project: ProjectCaseStudy }) {
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-[1fr_0.9fr]">
             <div>
-              <h2 className="mb-5 text-3xl font-bold text-slate-900">Project Outcomes</h2>
+              <h2 className="mb-5 text-3xl font-bold text-slate-900"><T id="txt_73c34539515d" /></h2>
               <ul className="space-y-4">
                 {project.outcomes.map((item) => (
                   <li key={item} className="rounded-2xl border border-slate-200 bg-white px-5 py-4 text-slate-700 shadow-sm">
@@ -108,7 +108,7 @@ export function ProjectPageContent({ project }: { project: ProjectCaseStudy }) {
             </div>
 
             <div>
-              <h2 className="mb-5 text-3xl font-bold text-slate-900">Products Used</h2>
+              <h2 className="mb-5 text-3xl font-bold text-slate-900"><T id="txt_cc125f767c6e" /></h2>
               <div className="space-y-4">
                 {project.productsUsed.map((product) => (
                   <Link
@@ -117,7 +117,7 @@ export function ProjectPageContent({ project }: { project: ProjectCaseStudy }) {
                     className="flex items-center justify-between rounded-2xl border border-slate-200 bg-white px-5 py-4 text-slate-900 shadow-sm transition-colors hover:border-blue-200 hover:text-blue-800"
                   >
                     <span className="font-medium">{product.name}</span>
-                    <span className="text-sm">View {product.name}</span>
+                    <span className="text-sm"><T id="txt_dcc839a4015c" /> {product.name}</span>
                   </Link>
                 ))}
               </div>

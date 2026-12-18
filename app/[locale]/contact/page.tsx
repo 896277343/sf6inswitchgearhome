@@ -1,3 +1,4 @@
+import { T } from "@/components/i18n/text";
 // Next.js Imports
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
@@ -113,20 +114,19 @@ export default async function ContactPage({
           <Breadcrumb className="mb-8 text-white/80">
             <BreadcrumbList>
               <BreadcrumbItem>
-                <BreadcrumbLink href="/" className="text-white/80 hover:text-white">Home</BreadcrumbLink>
+                <BreadcrumbLink href="/" className="text-white/80 hover:text-white"><T id="txt_3a78695388b3" /></BreadcrumbLink>
               </BreadcrumbItem>
               <BreadcrumbSeparator className="text-white/50" />
               <BreadcrumbItem>
-                <BreadcrumbPage className="text-white">Contact Us</BreadcrumbPage>
+                <BreadcrumbPage className="text-white"><T id="txt_98b67063cf8e" /></BreadcrumbPage>
               </BreadcrumbItem>
             </BreadcrumbList>
           </Breadcrumb>
           
           <div className="text-center max-w-4xl mx-auto">
-            <h1 className="text-4xl sm:text-5xl font-bold mb-6">Get in touch</h1>
+            <h1 className="text-4xl sm:text-5xl font-bold mb-6"><T id="txt_115e410f01dc" /></h1>
             <p className="text-xl mb-8 opacity-90">
-              Contact us for all your SF6 gas solution needs. Our experts are ready to help you find the right equipment and services for your specific requirements.
-            </p>
+              <T id="txt_9763c671b2cf" /> </p>
           </div>
         </div>
       </section>
@@ -136,7 +136,7 @@ export default async function ContactPage({
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row gap-12">
             <div className="lg:w-1/2">
-              <h2 className="text-3xl font-bold mb-6">Contact Information</h2>
+              <h2 className="text-3xl font-bold mb-6"><T id="txt_7c01aec3b1d2" /></h2>
               <div className="space-y-6">
                 <div className="flex items-center gap-3">
                   <MapPin size={24} className="text-blue-800" />
@@ -157,34 +157,34 @@ export default async function ContactPage({
               </div>
               
               <div className="mt-12">
-                <h3 className="text-2xl font-semibold mb-4">Why Choose {siteConfig.brand.legalName}</h3>
+                <h3 className="text-2xl font-semibold mb-4"><T id="txt_bd224236c9c7" /> {siteConfig.brand.legalName}</h3>
                 <ul className="space-y-3">
                   <li className="flex items-start gap-3">
                     <CheckCircle size={20} className="text-green-600 mt-1 flex-shrink-0" />
-                    <span>25 years of experience in SF6 gas solutions</span>
+                    <span><T id="txt_d1164a4f9ab6" /></span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle size={20} className="text-green-600 mt-1 flex-shrink-0" />
-                    <span>High-quality products with international certifications</span>
+                    <span><T id="txt_1aca0a59620f" /></span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle size={20} className="text-green-600 mt-1 flex-shrink-0" />
-                    <span>Expert technical support and after-sales service</span>
+                    <span><T id="txt_0583dfa4a798" /></span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle size={20} className="text-green-600 mt-1 flex-shrink-0" />
-                    <span>Competitive pricing and flexible payment options</span>
+                    <span><T id="txt_61519155322b" /></span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle size={20} className="text-green-600 mt-1 flex-shrink-0" />
-                    <span>Fast delivery and worldwide shipping</span>
+                    <span><T id="txt_6df3fd0e921d" /></span>
                   </li>
                 </ul>
               </div>
             </div>
             <div className="lg:w-1/2">
               <div className="bg-white p-8 rounded-lg shadow-sm">
-                <h3 className="text-2xl font-bold mb-6">Send us a message</h3>
+                <h3 className="text-2xl font-bold mb-6"><T id="txt_db12dec8c345" /></h3>
                 <form method="POST" action="/api/inquiry" className="space-y-4">
                   <input type="hidden" name="from_company" value={siteConfig.brand.legalName} />
                   <input type="hidden" name="referer" value={`${siteConfig.site_domain}/contact`} />
@@ -192,7 +192,7 @@ export default async function ContactPage({
                   <input type="hidden" name="failure_path" value="/contact" />
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div>
-                      <label className="block mb-2 font-medium">Name</label>
+                      <label className="block mb-2 font-medium"><T id="txt_dcd1d5223f73" /></label>
                       <input 
                         type="text" 
                         name="name" 
@@ -202,7 +202,7 @@ export default async function ContactPage({
                       />
                     </div>
                     <div>
-                      <label className="block mb-2 font-medium">Email</label>
+                      <label className="block mb-2 font-medium"><T id="txt_969ccbd3cf63" /></label>
                       <input 
                         type="email" 
                         name="email" 
@@ -213,7 +213,7 @@ export default async function ContactPage({
                     </div>
                   </div>
                   <div>
-                    <label className="block mb-2 font-medium">Message</label>
+                    <label className="block mb-2 font-medium"><T id="txt_2f77668a9dfb" /></label>
                     <textarea 
                       name="content"
                       className="w-full px-4 py-2 border rounded-lg h-32"
@@ -223,8 +223,7 @@ export default async function ContactPage({
                     ></textarea>
                   </div>
                   <Button type="submit" className="w-full bg-blue-800 hover:bg-blue-700 text-white">
-                    Send Message
-                  </Button>
+                    <T id="txt_0fe0571facd9" /> </Button>
                 </form>
               </div>
             </div>
@@ -236,17 +235,14 @@ export default async function ContactPage({
       <section className="py-20 bg-gray-50">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold mb-6">Ready to Get Started?</h2>
+            <h2 className="text-3xl font-bold mb-6"><T id="txt_9d1eae45a02e" /></h2>
             <p className="text-xl mb-8">
-              Contact us today to discuss your SF6 gas solution needs and get a free consultation from our experts.
-            </p>
+              <T id="txt_a868b54ad7e6" /> </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Button className="bg-blue-800 hover:bg-blue-700 text-white text-lg px-8 py-6">
-                Request a Quote
-              </Button>
+                <T id="txt_27a97907f0f3" /> </Button>
               <Button className="bg-transparent border border-blue-800 text-blue-800 hover:bg-blue-50 text-lg px-8 py-6">
-                Call Us Now
-              </Button>
+                <T id="txt_5b1486685be3" /> </Button>
             </div>
           </div>
         </div>

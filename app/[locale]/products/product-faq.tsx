@@ -1,3 +1,4 @@
+import { T } from "@/components/i18n/text";
 import Script from "next/script";
 
 type ProductFaqItem = {
@@ -76,8 +77,7 @@ export function ProductFaqSection({
 
         <div className="max-w-4xl">
           <h2 className="mb-6 text-2xl font-bold text-gray-900 sm:text-3xl">
-            {productName} FAQ
-          </h2>
+            {productName} <T id="txt_dbc468a14b60" /> </h2>
           <div className="space-y-4">
             {faqItems.map((item) => (
               <div key={item.question} className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
