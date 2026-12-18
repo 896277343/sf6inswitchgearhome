@@ -1,0 +1,23 @@
+{
+  "nav.home": "Home",
+  "nav.products": "Products",
+  "nav.tools": "SF6 Calculator",
+  "nav.blog": "Blog & Guides",
+  "nav.projects": "Projects",
+  "nav.about": "About",
+  "nav.contact": "Contact",
+  "nav.cta": "Get in touch",
+  "nav.language": "Language",
+  "blog.kicker": "SF6 KNOWLEDGE BASE",
+  "blog.title": "SF6 Gas Handling Articles & Technical Guides",
+  "blog.lead": "Engineering guides on SF6 gas recovery, purification, leak detection, GIS maintenance, and environmental compliance.",
+  "blog.readMore": "Read article",
+  "blog.backToBlog": "Back to all articles",
+  "blog.publishedOn": "Published",
+  "blog.updatedOn": "Updated",
+  "blog.minRead": "min read",
+  "blog.noArticles": "No published articles yet. Publish your first article from the Windows Desktop Publisher or FastGPT API.",
+  "footer.website": "Website",
+  "footer.resources": "Resources",
+  "footer.rights": "All rights reserved."
+}
